@@ -161,3 +161,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 ---
 
 Built with ❤️ on Base Chain
+
+## Contributing
+
+Contributions welcome!
